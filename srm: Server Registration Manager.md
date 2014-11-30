@@ -33,6 +33,6 @@ The following settings are supported:
 | Setting            | Value                              |
 |--------------------|------------------------------------|
 | LoggingMode        | Disabled, Debug, EventLog, File    | 
-| LogPath            | <Any file path>                    | 
+| LogPath            | *Any file path*                    | 
 
-Currently, all SharpShell settings are related to Diagnostics, hit the Diagnostics wiki page for more details.
+Currently, all SharpShell settings are related to Diagnostics, hit the [[Debugging & Diagnostics]] wiki page for more details.
