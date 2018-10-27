@@ -2,7 +2,12 @@ By their nature, Shell Extensions can be difficult to debug. Whether running in 
 
 In earlier versions of SharpShell, all logging was done to the Event Log, under the 'SharpShell' source. This is not suitable for diagnostics in many scenarios, as writing to the event log requires certain administrative privileges. SharpShell now supports a variety of ways to configure logging.
 
-### SharpShell Logging APIs
+### Table of Contents  
+[Logging APIs](#SharpShell-Logging-APIs)  
+[Configuration](#Configuring-Logging)
+
+
+#### SharpShell Logging APIs 
 
 You can log messages and errors when referencing SharpShell with the commands:
 
