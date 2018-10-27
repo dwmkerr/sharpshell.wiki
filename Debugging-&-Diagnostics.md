@@ -50,7 +50,7 @@ Each of the logging modes are detailed below.
 
 **Debug**
 
-This is the safest logging mode to use as it requires no administrative privileges. Messages are written to the Windows Debug Log, and can be viewed with the free [DebugView](todo) app or the command line version dbmon.exe.
+This is the safest logging mode to use as it requires no administrative privileges. Messages are written to the Windows Debug Log, and can be viewed with the free [DebugView](Viewing-the-SharpShell-Server-Debug-Log) app or the command line version dbmon.exe.
 
 **EventLog**
 
